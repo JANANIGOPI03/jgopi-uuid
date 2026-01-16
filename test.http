@@ -1,0 +1,41 @@
+POST http://localhost:3001/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@test.com",
+  "password": "admin123"
+}
+
+### GET TASKS
+GET http://localhost:3001/api/tasks
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsInJvbGUiOiJBRE1JTiIsIm9yZ0lkIjoxLCJpYXQiOjE3Njg1Mjk5MDQsImV4cCI6MTc2ODUzMzUwNH0.5DSXcrrfEgLwHrzBofK1QefwApERglOyVW54Yxse0fY
+###
+
+### CREATE TASK
+POST http://localhost:3001/api/tasks
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsInJvbGUiOiJBRE1JTiIsIm9yZ0lkIjoxLCJpYXQiOjE3Njg1Mjk5MDQsImV4cCI6MTc2ODUzMzUwNH0.5DSXcrrfEgLwHrzBofK1QefwApERglOyVW54Yxse0fY  
+Content-Type: application/json
+
+{
+  "title": "Finish Assignment",
+  "category": "Work"
+}
+### CREATE TASK
+POST http://localhost:3001/api/tasks
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsInJvbGUiOiJBRE1JTiIsIm9yZ0lkIjoxLCJpYXQiOjE3Njg1Mjk5MDQsImV4cCI6MTc2ODUzMzUwNH0.5DSXcrrfEgLwHrzBofK1QefwApERglOyVW54Yxse0fY
+Content-Type: application/json
+
+{
+  "title": "My First Task",
+  "category": "General"
+}
+
+### UPDATE TASK
+PUT http://localhost:3001/api/tasks/1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsInJvbGUiOiJBRE1JTiIsIm9yZ0lkIjoxLCJpYXQiOjE3Njg1Mjk5MDQsImV4cCI6MTc2ODUzMzUwNH0.5DSXcrrfEgLwHrzBofK1QefwApERglOyVW54Yxse0fY
+Content-Type: application/json
+
+{
+  "title": "Updated Task Title",
+  "category": "Updated Category"
+}
